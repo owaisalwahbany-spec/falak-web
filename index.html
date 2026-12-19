@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="اويس عبدالرقيب عقلان حيدر">
+  <meta name="description" content="دليل فَلَك العربي لاستكشاف كواكب المجموعة الشمسية والمقارنة بينها واختبار معرفتك بها.">
+  <title>الرئيسية | فَلَك</title>
+  <link rel="icon" href="images/brand.svg">
+  <link rel="stylesheet" href="vendor/css/bootstrap.rtl.min.css">
+  <link rel="stylesheet" href="vendor/css/toastify.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="index">
+  <a class="skip" href="#main">انتقل إلى المحتوى</a>
+  <header class="site-header">
+    <nav class="wrap navbar navbar-expand-lg" aria-label="التنقل الرئيسي">
+      <a class="brand" href="index.html"><img class="logo" src="images/brand.svg" alt="" aria-hidden="true">فَلَك</a>
+      <a class="mobile-account d-lg-none" aria-label="الحساب" href="html/login.html"><img class="icon" src="images/user.svg" alt="" aria-hidden="true"></a>
+      <button type="button" class="menu d-lg-none" aria-label="القائمة" aria-controls="navigation" aria-expanded="false" data-bs-target="#navigation" data-bs-toggle="collapse"><img class="icon" src="images/menu.svg" alt="" aria-hidden="true"></button>
+      <div class="collapse navbar-collapse" id="navigation">
+        <ul class="navbar-nav">
+          <li><a href="index.html" aria-current="page">الرئيسية</a></li>
+          <li><a href="html/planets.html">الكواكب</a></li>
+          <li><a href="html/compare.html">المقارنة</a></li>
+          <li><a href="html/quiz.html">اختبر نفسك</a></li>
+          <li><a href="html/contact.html">تواصل معنا</a></li>
+        </ul>
+        <div class="account">
+          <a href="html/login.html">تسجيل الدخول</a>
+          <a href="html/signup.html" class="pill primary">إنشاء حساب</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="intro">
+          <p class="eyebrow"><img class="icon" src="images/star.svg" alt="" aria-hidden="true">دليلك إلى الفضاء</p>
+          <h1>استكشف <span>المجموعة الشمسية</span></h1>
+          <p class="lead-text">تعرّف على الكواكب الثمانية، وقارن بينها،<br>ثم اختبر معلوماتك في خمس محطات.</p>
+          <div class="hero-links">
+            <a class="pill primary" href="html/planets.html">تصفّح الكواكب <img class="icon" src="images/arrow.svg" alt="" aria-hidden="true"></a>
+            <a class="pill" href="html/quiz.html">اختبر نفسك <img class="icon" src="images/rocket.svg" alt="" aria-hidden="true"></a>
+          </div>
+        </div>
+        <div class="scene" dir="ltr" role="region" aria-label="عرض صور الكواكب">
+          <a class="credit" href="https://wowslider.com/" target="_blank" rel="noopener noreferrer" lang="en">WOWSlider</a>
+          <img class="orbit" src="images/orbit.svg" alt="" aria-hidden="true"><img class="spark one" src="images/star.svg" alt="" aria-hidden="true"><img class="spark two" src="images/star.svg" alt="" aria-hidden="true">
+          <div id="wowslider-container1">
+            <div class="ws_images">
+              <ul>
+                <li><img src="images/saturn.webp" alt="زحل" id="wows1_0"></li>
+                <li><img src="images/earth.webp" alt="الأرض" id="wows1_1"></li>
+                <li><img src="images/mars.webp" alt="المريخ" id="wows1_2"></li>
+              </ul>
+            </div>
+            <div class="ws_bullets"><div>
+              <a href="#" aria-label="زحل" class="ws_selbull">1</a>
+              <a href="#" aria-label="الأرض">2</a>
+              <a href="#" aria-label="المريخ">3</a>
+            </div></div>
+          </div>
+          <div class="slider-actions">
+            <button id="next" aria-label="الصورة التالية"><img class="icon" src="images/next.svg" alt="" aria-hidden="true"></button>
+            <button id="pause" aria-label="إيقاف العرض"><img class="icon" src="images/pause.svg" alt="" aria-hidden="true"></button>
+            <button id="prev" aria-label="الصورة السابقة"><img class="icon" src="images/prev.svg" alt="" aria-hidden="true"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap featured">
+      <div class="section-title">
+        <h2>كواكب صخرية</h2>
+        <a class="link" href="html/planets.html">كل الكواكب <img class="icon" src="images/left.svg" alt="" aria-hidden="true"></a>
+      </div>
+      <div class="planet-grid">
+        <article class="planet" data-key="mercury" data-type="rock">
+          <span class="number">01</span>
+          <button class="save" aria-label="حفظ عطارد" aria-pressed="false"><img class="icon" src="images/save.svg" alt="" aria-hidden="true"></button>
+          <img class="globe" src="images/mercury.webp" alt="" loading="lazy">
+          <h3><button class="details" aria-haspopup="dialog">عطارد</button></h3>
+          <p>كوكب صخري</p>
+          <img class="go" src="images/left.svg" alt="" aria-hidden="true">
+        </article>
+        <article class="planet" data-key="venus" data-type="rock">
+          <span class="number">02</span>
+          <button class="save" aria-label="حفظ الزهرة" aria-pressed="false"><img class="icon" src="images/save.svg" alt="" aria-hidden="true"></button>
+          <img class="globe" src="images/venus.webp" alt="" loading="lazy">
+          <h3><button class="details" aria-haspopup="dialog">الزهرة</button></h3>
+          <p>كوكب صخري</p>
+          <img class="go" src="images/left.svg" alt="" aria-hidden="true">
+        </article>
+        <article class="planet" data-key="earth" data-type="rock">
+          <span class="number">03</span>
+          <button class="save" aria-label="حفظ الأرض" aria-pressed="false"><img class="icon" src="images/save.svg" alt="" aria-hidden="true"></button>
+          <img class="globe" src="images/earth.webp" alt="" loading="lazy">
+          <h3><button class="details" aria-haspopup="dialog">الأرض</button></h3>
+          <p>كوكب صخري</p>
+          <img class="go" src="images/left.svg" alt="" aria-hidden="true">
+        </article>
+        <article class="planet" data-key="mars" data-type="rock">
+          <span class="number">04</span>
+          <button class="save" aria-label="حفظ المريخ" aria-pressed="false"><img class="icon" src="images/save.svg" alt="" aria-hidden="true"></button>
+          <img class="globe" src="images/mars.webp" alt="" loading="lazy">
+          <h3><button class="details" aria-haspopup="dialog">المريخ</button></h3>
+          <p>كوكب صخري</p>
+          <img class="go" src="images/left.svg" alt="" aria-hidden="true">
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <a class="brand" href="index.html"><img class="logo" src="images/brand.svg" alt="" aria-hidden="true">فَلَك</a>
+    <p>تصميم وتطوير · اويس عبدالرقيب عقلان حيدر <span> | جامعة صنعاء</span></p>
+    <button class="link" id="about">عن فَلَك والمصادر</button>
+  </footer>
+  <div class="modal fade" id="aboutModal" tabindex="-1" aria-label="عن فَلَك والمصادر" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content">
+        <button class="x" data-bs-dismiss="modal" aria-label="إغلاق"><img class="icon" src="images/close.svg" alt="" aria-hidden="true"></button>
+        <div class="modal-body" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+  <div class="modal fade" id="planetModal" tabindex="-1" aria-label="تفاصيل الكوكب" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content">
+        <button class="x" data-bs-dismiss="modal" aria-label="إغلاق"><img class="icon" src="images/close.svg" alt="" aria-hidden="true"></button>
+        <div class="modal-body" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+  <script src="vendor/js/jquery.min.js"></script>
+  <script src="vendor/js/bootstrap.bundle.min.js"></script>
+  <script src="vendor/js/toastify.js"></script>
+  <script src="js/planets.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/slider.js"></script>
+</body>
+</html>
