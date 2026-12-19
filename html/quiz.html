@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="اويس عبدالرقيب عقلان حيدر">
+  <meta name="description" content="دليل فَلَك العربي لاستكشاف كواكب المجموعة الشمسية والمقارنة بينها واختبار معرفتك بها.">
+  <title>اختبر نفسك | فَلَك</title>
+  <link rel="icon" href="../images/brand.svg">
+  <link rel="stylesheet" href="../vendor/css/bootstrap.rtl.min.css">
+  <link rel="stylesheet" href="../vendor/css/toastify.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="quiz">
+  <a class="skip" href="#main">انتقل إلى المحتوى</a>
+  <header class="site-header">
+    <nav class="wrap navbar navbar-expand-lg" aria-label="التنقل الرئيسي">
+      <a class="brand" href="../index.html"><img class="logo" src="../images/brand.svg" alt="" aria-hidden="true">فَلَك</a>
+      <a class="mobile-account d-lg-none" aria-label="الحساب" href="../html/login.html"><img class="icon" src="../images/user.svg" alt="" aria-hidden="true"></a>
+      <button type="button" class="menu d-lg-none" aria-label="القائمة" aria-controls="navigation" aria-expanded="false" data-bs-target="#navigation" data-bs-toggle="collapse"><img class="icon" src="../images/menu.svg" alt="" aria-hidden="true"></button>
+      <div class="collapse navbar-collapse" id="navigation">
+        <ul class="navbar-nav">
+          <li><a href="../index.html">الرئيسية</a></li>
+          <li><a href="../html/planets.html">الكواكب</a></li>
+          <li><a href="../html/compare.html">المقارنة</a></li>
+          <li><a href="../html/quiz.html" aria-current="page">اختبر نفسك</a></li>
+          <li><a href="../html/contact.html">تواصل معنا</a></li>
+        </ul>
+        <div class="account">
+          <a href="../html/login.html">تسجيل الدخول</a>
+          <a href="../html/signup.html" class="pill primary">إنشاء حساب</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main id="main">
+    <header class="page-title"><div class="wrap">
+      <h1>اختبر نفسك</h1>
+      <p>خمسة أسئلة عن كواكب المجموعة الشمسية.</p>
+    </div></header>
+    <section class="wrap sheet quiz">
+      <div id="questionBox">
+        <p id="counter"></p>
+        <progress max="5" value="1" aria-label="التقدم في الاختبار"></progress>
+        <h2 tabindex="-1" id="question"></h2>
+        <div id="answers"></div>
+        <p id="explain" aria-live="polite"></p>
+        <button class="pill primary" id="step" hidden>السؤال التالي</button>
+      </div>
+      <div id="result" hidden>
+        <img src="../images/rocket.svg" alt="" width="64">
+        <h2 tabindex="-1">أكملت الاختبار</h2>
+        <strong id="score" dir="ltr"></strong>
+        <button id="again" class="pill primary">أعد الاختبار</button>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <a class="brand" href="../index.html"><img class="logo" src="../images/brand.svg" alt="" aria-hidden="true">فَلَك</a>
+    <p>تصميم وتطوير · اويس عبدالرقيب عقلان حيدر <span> | جامعة صنعاء</span></p>
+    <button class="link" id="about">عن فَلَك والمصادر</button>
+  </footer>
+  <div class="modal fade" id="aboutModal" tabindex="-1" aria-label="عن فَلَك والمصادر" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content">
+        <button class="x" data-bs-dismiss="modal" aria-label="إغلاق"><img class="icon" src="../images/close.svg" alt="" aria-hidden="true"></button>
+        <div class="modal-body" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+  <script src="../vendor/js/jquery.min.js"></script>
+  <script src="../vendor/js/bootstrap.bundle.min.js"></script>
+  <script src="../vendor/js/toastify.js"></script>
+  <script src="../js/planets.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="../js/quiz.js"></script>
+</body>
+</html>

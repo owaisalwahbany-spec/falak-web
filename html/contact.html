@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="اويس عبدالرقيب عقلان حيدر">
+  <meta name="description" content="دليل فَلَك العربي لاستكشاف كواكب المجموعة الشمسية والمقارنة بينها واختبار معرفتك بها.">
+  <title>تواصل معنا | فَلَك</title>
+  <link rel="icon" href="../images/brand.svg">
+  <link rel="stylesheet" href="../vendor/css/bootstrap.rtl.min.css">
+  <link rel="stylesheet" href="../vendor/css/toastify.min.css">
+  <link rel="stylesheet" href="../vendor/css/fontawesome.min.css">
+  <link rel="stylesheet" href="../vendor/css/brands.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="contact">
+  <a class="skip" href="#main">انتقل إلى المحتوى</a>
+  <header class="site-header">
+    <nav class="wrap navbar navbar-expand-lg" aria-label="التنقل الرئيسي">
+      <a class="brand" href="../index.html"><img class="logo" src="../images/brand.svg" alt="" aria-hidden="true">فَلَك</a>
+      <a class="mobile-account d-lg-none" aria-label="الحساب" href="../html/login.html"><img class="icon" src="../images/user.svg" alt="" aria-hidden="true"></a>
+      <button type="button" class="menu d-lg-none" aria-label="القائمة" aria-controls="navigation" aria-expanded="false" data-bs-target="#navigation" data-bs-toggle="collapse"><img class="icon" src="../images/menu.svg" alt="" aria-hidden="true"></button>
+      <div class="collapse navbar-collapse" id="navigation">
+        <ul class="navbar-nav">
+          <li><a href="../index.html">الرئيسية</a></li>
+          <li><a href="../html/planets.html">الكواكب</a></li>
+          <li><a href="../html/compare.html">المقارنة</a></li>
+          <li><a href="../html/quiz.html">اختبر نفسك</a></li>
+          <li><a href="../html/contact.html" aria-current="page">تواصل معنا</a></li>
+        </ul>
+        <div class="account">
+          <a href="../html/login.html">تسجيل الدخول</a>
+          <a href="../html/signup.html" class="pill primary">إنشاء حساب</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="wrap form-grid">
+      <section class="sheet form-sheet">
+        <h1>تواصل معنا</h1>
+        <p>أرسل مقترحًا أو سؤالًا عن فَلَك.</p>
+        <form id="contactForm" novalidate>
+          <div class="field">
+            <label for="fullName">الاسم الكامل</label>
+            <div class="control"><input id="fullName" class="form-control" aria-describedby="fullName-error" required type="text" autocomplete="name" minlength="2" maxlength="65" dir="auto"></div>
+            <small id="fullName-error" class="invalid-feedback"></small>
+          </div>
+          <div class="field">
+            <label for="email">البريد الإلكتروني</label>
+            <div class="control"><input id="email" class="form-control" aria-describedby="email-error" required type="email" autocomplete="email" minlength="2" maxlength="120" dir="auto"></div>
+            <small id="email-error" class="invalid-feedback"></small>
+          </div>
+          <div class="field">
+            <label for="message">الرسالة</label>
+            <div class="control"><textarea id="message" class="form-control" aria-describedby="message-error" required rows="4" minlength="10" maxlength="1200"></textarea></div>
+            <small id="message-error" class="invalid-feedback"></small>
+          </div>
+          
+          <p class="form-status" role="alert"></p>
+          <button type="submit" class="pill primary">فتح تطبيق البريد</button>
+        </form>
+        <p class="form-end">راجع الرسالة وأضف عنوان المستلم في تطبيق البريد ثم أرسلها.</p>
+      </section>
+      <div class="visual">
+        <div class="illustration">
+          <img class="orbit" src="../images/orbit.svg" alt="" aria-hidden="true"><img class="spark one" src="../images/star.svg" alt="" aria-hidden="true"><img class="spark two" src="../images/star.svg" alt="" aria-hidden="true">
+          <img class="world" src="../images/earth.webp" alt="">
+        </div>
+        <aside class="social">
+          <h2>تابع ناسا على المنصات الاجتماعية</h2>
+          <div>
+            <a href="https://www.facebook.com/NASA/" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://www.youtube.com/@NASA" aria-label="YouTube" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://www.instagram.com/nasa/" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <footer class="wrap footer">
+    <a class="brand" href="../index.html"><img class="logo" src="../images/brand.svg" alt="" aria-hidden="true">فَلَك</a>
+    <p>تصميم وتطوير · اويس عبدالرقيب عقلان حيدر <span> | جامعة صنعاء</span></p>
+    <button class="link" id="about">عن فَلَك والمصادر</button>
+  </footer>
+  <div class="modal fade" id="aboutModal" tabindex="-1" aria-label="عن فَلَك والمصادر" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content">
+        <button class="x" data-bs-dismiss="modal" aria-label="إغلاق"><img class="icon" src="../images/close.svg" alt="" aria-hidden="true"></button>
+        <div class="modal-body" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+  <script src="../vendor/js/jquery.min.js"></script>
+  <script src="../vendor/js/bootstrap.bundle.min.js"></script>
+  <script src="../vendor/js/toastify.js"></script>
+  <script src="../js/planets.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="../js/forms.js"></script>
+</body>
+</html>
